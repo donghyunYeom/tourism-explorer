@@ -2,6 +2,17 @@
 
 한국관광공사 TourAPI 4.0과 Kakao Map API를 활용하여 사용자의 현재 위치 또는 특정 지역을 기반으로 주변 관광지와 맛집을 탐색할 수 있는 웹 서비스입니다.
 
+<div align="center">
+
+![Next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+
+</div>
+
 ## 주요 기능
 
 - 📍 **현재 위치 기반 검색**: 사용자의 현재 위치를 기준으로 주변 관광지/맛집 실시간 검색
@@ -12,12 +23,29 @@
 ## 기술 스택
 
 ### Frontend
+<div>
+
+![Next.js](https://img.shields.io/badge/Next.js-14-black?style=flat-square&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+
+</div>
+
 - **Next.js 14** (App Router)
 - **TypeScript**
 - **Tailwind CSS**
 - **Kakao Map JavaScript SDK**
 
 ### Backend
+<div>
+
+![Node.js](https://img.shields.io/badge/Node.js-18+-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-4.18-000000?style=flat-square&logo=express&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-1.6-5A29E4?style=flat-square&logo=axios&logoColor=white)
+
+</div>
+
 - **Node.js**
 - **Express.js**
 - **Axios**
